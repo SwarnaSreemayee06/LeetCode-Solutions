@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0283-move-zeroes](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0360-sort-transformed-array](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0360-sort-transformed-array) |
+| [0877-stone-game](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0877-stone-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1207-unique-number-of-occurrences](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0050-powx-n) |
 | [0360-sort-transformed-array](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0360-sort-transformed-array) |
+| [0877-stone-game](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0877-stone-game) |
 ## String
 |  |
 | ------- |
@@ -103,4 +105,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0877-stone-game) |
+## Minimax
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0877-stone-game) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0877-stone-game) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
