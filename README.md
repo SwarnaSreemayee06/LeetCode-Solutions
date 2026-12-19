@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0360-sort-transformed-array](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0360-sort-transformed-array) |
 | [0735-asteroid-collision](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0735-asteroid-collision) |
+| [0804-unique-morse-code-words](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0804-unique-morse-code-words) |
 | [0877-stone-game](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0877-stone-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1207-unique-number-of-occurrences](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1207-unique-number-of-occurrences) |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0041-first-missing-positive](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0041-first-missing-positive) |
 | [0242-valid-anagram](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0242-valid-anagram) |
+| [0804-unique-morse-code-words](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0804-unique-morse-code-words) |
 | [1207-unique-number-of-occurrences](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1657-determine-if-two-strings-are-close](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0709-to-lower-case](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0709-to-lower-case) |
+| [0804-unique-morse-code-words](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0804-unique-morse-code-words) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1657-determine-if-two-strings-are-close](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1768-merge-strings-alternately](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1768-merge-strings-alternately) |
