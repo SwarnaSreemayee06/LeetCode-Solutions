@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1207-unique-number-of-occurrences](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2352-equal-row-and-column-pairs](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2352-equal-row-and-column-pairs) |
 ## Hash Table
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0360-sort-transformed-array](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0360-sort-transformed-array) |
 | [0877-stone-game](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0877-stone-game) |
 | [0878-nth-magical-number](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0878-nth-magical-number) |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 ## String
 |  |
 | ------- |
@@ -81,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1657-determine-if-two-strings-are-close](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1768-merge-strings-alternately](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1768-merge-strings-alternately) |
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2390-removing-stars-from-a-string](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2390-removing-stars-from-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 ## Simulation
@@ -151,5 +154,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2352-equal-row-and-column-pairs](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2352-equal-row-and-column-pairs) |
 <!---LeetCode Topics End-->
