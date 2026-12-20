@@ -4,12 +4,12 @@ class Solution:
         n=len(nums2)
         s=set()
         if m<n:
-            for i in nums1:
-                if i in nums2:
+            for i in set(nums1):
+                if i in set(nums2):
                     s.add(i)
         else:
-            for i in nums2:
-                if i in nums1:
+            for i in set(nums2):
+                if i in set(nums1):
                     s.add(i)
         return list(s)
         
