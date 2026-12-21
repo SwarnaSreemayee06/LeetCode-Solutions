@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0877-stone-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1207-unique-number-of-occurrences](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1207-unique-number-of-occurrences) |
+| [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0804-unique-morse-code-words](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0804-unique-morse-code-words) |
 | [1207-unique-number-of-occurrences](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1207-unique-number-of-occurrences) |
+| [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1657-determine-if-two-strings-are-close](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
@@ -67,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0360-sort-transformed-array](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0360-sort-transformed-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1657-determine-if-two-strings-are-close](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1657-determine-if-two-strings-are-close) |
 ## Math
 |  |
@@ -169,4 +172,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2352-equal-row-and-column-pairs](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2352-equal-row-and-column-pairs) |
+## Greedy
+|  |
+| ------- |
+| [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 <!---LeetCode Topics End-->
