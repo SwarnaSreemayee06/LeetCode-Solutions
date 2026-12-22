@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0050-powx-n) |
+| [0067-add-binary](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0360-sort-transformed-array](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0360-sort-transformed-array) |
 | [0877-stone-game](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0877-stone-game) |
 | [0878-nth-magical-number](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0878-nth-magical-number) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0151-reverse-words-in-a-string](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0383-ransom-note) |
@@ -108,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0043-multiply-strings) |
+| [0067-add-binary](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0735-asteroid-collision](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0735-asteroid-collision) |
 | [2352-equal-row-and-column-pairs](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2352-equal-row-and-column-pairs) |
 | [2390-removing-stars-from-a-string](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2390-removing-stars-from-a-string) |
@@ -136,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0136-single-number) |
 ## Database
 |  |
