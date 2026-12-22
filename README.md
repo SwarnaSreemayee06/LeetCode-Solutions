@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0360-sort-transformed-array](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0360-sort-transformed-array) |
 | [0877-stone-game](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0877-stone-game) |
 | [0878-nth-magical-number](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0878-nth-magical-number) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 ## String
 |  |
@@ -177,4 +178,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
+## Linked List
+|  |
+| ------- |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 <!---LeetCode Topics End-->
