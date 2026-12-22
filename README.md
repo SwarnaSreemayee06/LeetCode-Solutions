@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0041-first-missing-positive) |
 | [0242-valid-anagram](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0383-ransom-note](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0383-ransom-note) |
 | [0804-unique-morse-code-words](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0804-unique-morse-code-words) |
 | [1207-unique-number-of-occurrences](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0058-length-of-last-word) |
 | [0151-reverse-words-in-a-string](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0242-valid-anagram) |
+| [0383-ransom-note](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0383-ransom-note) |
 | [0709-to-lower-case](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0709-to-lower-case) |
 | [0804-unique-morse-code-words](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0804-unique-morse-code-words) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -142,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0383-ransom-note](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/0383-ransom-note) |
 | [1657-determine-if-two-strings-are-close](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/SwarnaSreemayee06/LeetCode-Solutions/tree/master/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
